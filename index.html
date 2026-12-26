@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>กะดึกมูลนิธิ</title>
-<meta name="claude:search" content="เกมจำลองมูลนิธิกู้ภัยไทยเล่นบนเว็บ ภาษาไทย ผู้เล่นขับรถกู้ภัย 3 มิติในเมืองตอนกลางคืน ปฐมพยาบาล นำส่งโรงพยาบาล แล้วบริหารมูลนิธิทั้งปี: จดทะเบียน ใบอนุญาตเรี่ยไร ภาษี เงินบริจาค CSR อาสาสมัคร งานสงเคราะห์ และภัยน้ำท่วม Thai rescue foundation simulator, ambulance driving and nonprofit management game.">
+<meta name="claude:search" content="เกมจำลองมูลนิธิกู้ภัยไทยเล่นบนเว็บ ภาษาไทย ผู้เล่นขับรถกู้ภัย 3 มิติในเมืองตอนกลางคืน ปฐมพยาบาล นำส่งโรงพยาบาล แล้วบริหารมูลนิธิทั้งปี: จดทะเบียน ใบอนุญาตเรี่ยไร ภาษี เงินบริจาค CSR อาสาสมัคร งานสงเคราะห์ ภัยน้ำท่วม พร้อมบทเรียนกู้ภัยและสรุปเคสกับเงินทุกเดือน Thai rescue foundation simulator, ambulance driving and nonprofit management game.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700;800&family=Sarabun:wght@400;600;700&display=swap">
@@ -64,7 +64,7 @@ button:not(:disabled):hover{filter:brightness(.94)}
 #call .in{padding:12px 16px 16px}#call h2{font-size:22px;line-height:1.25}#call .row{display:flex;gap:8px;margin-top:12px}#call .row button{flex:1}
 #call .tm{height:5px;background:var(--red)}
 @media (max-width:640px){#call{bottom:200px}}
-#toast{position:fixed;left:50%;top:22%;transform:translateX(-50%);background:var(--paper);color:var(--ink);padding:10px 18px;border-radius:6px;font-family:var(--hd);max-width:min(480px,90vw);text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.35);pointer-events:none;opacity:0;transition:opacity .25s;z-index:9}#toast.on{opacity:1}
+#toast{position:fixed;left:50%;top:22%;transform:translateX(-50%);background:var(--paper);color:var(--ink);padding:10px 18px;border-radius:6px;font-family:var(--hd);width:max-content;max-width:min(480px,90vw);text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.35);pointer-events:none;opacity:0;transition:opacity .25s;z-index:9}#toast.on{opacity:1}
 </style>
 <div id="hud" hidden>
   <div id="clock" class="tag"><b class="num" id="hT">18:00</b><span id="hM"></span></div>
@@ -103,6 +103,7 @@ button:not(:disabled):hover{filter:brightness(.94)}
 #hq .top{background:var(--red);color:#fff;padding:12px 20px 10px;border-bottom:5px solid var(--blue)}
 #hq .top .l{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 #hq .top h2{font-size:22px;line-height:1.25}#hq .top .l>div{font-family:var(--hd)}
+.hm{display:flex;align-items:center;gap:12px}.hm button{min-height:40px;padding:4px 14px}
 .kpi{display:flex;gap:6px 26px;flex-wrap:wrap;align-items:baseline;font-family:var(--hd);margin-top:4px}.kpi b{font-size:28px;font-weight:700;line-height:1.15}
 .mts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:12px 20px;background:var(--wash);font-family:var(--hd);font-size:15px}.mts div{line-height:1.3}.mts b{float:right}.mts .bar{background:#cdd6d9;clear:both}
 #tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);padding:0 12px;flex:none}#tabs button{flex:none;background:none;border-radius:0;border-bottom:4px solid transparent;padding:8px 13px;color:var(--mute)}#tabs button[aria-selected=true]{color:var(--red);border-color:var(--red)}
@@ -113,10 +114,14 @@ button:not(:disabled):hover{filter:brightness(.94)}
 .note{background:#e5eff8;border-radius:6px;padding:12px 16px;margin-bottom:14px}.note.r{background:#fbe5e7}
 .vol{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.face{width:44px;height:44px;border-radius:50%;color:#fff;font:700 18px/44px var(--hd);text-align:center}.vol .bar{background:#dde4e6;width:120px}
 .rt{display:grid;gap:8px;margin:8px 0 14px}.rt .bar{height:26px;background:#dde4e6;position:relative}.rt .bar i{background:var(--blue)}.rt .bar u{position:absolute;top:0;bottom:0;width:3px;background:var(--red)}
-table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line)}td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line)}td:last-child,th:last-child,.nt td:nth-child(n+3),.nt th:nth-child(n+3){text-align:right;font-variant-numeric:tabular-nums}
+#body a{color:var(--blue)}.scroll{overflow-x:auto}.nt td,.nt th{white-space:nowrap}.nt .n{color:var(--red)}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.sum div{background:var(--wash);border-radius:6px;padding:9px 12px;font-family:var(--hd);font-size:15px;line-height:1.3}.sum b{display:block;font-size:24px;font-weight:700;line-height:1.2}.sum .hi{background:var(--blue);color:#fff}
+.les{border-bottom:1px solid var(--line)}.les summary{font:500 18px/1.4 var(--hd);padding:12px 0;cursor:pointer;min-height:44px}.les.d summary{color:var(--ok)}.les ul{margin:0 0 10px;padding-left:22px}.les .qa{display:grid;gap:8px;padding-bottom:14px}.les .qa button{text-align:left;line-height:1.35}
+.tri.t4{grid-template-columns:repeat(4,1fr)}.tri .black{background:#17242b}
 #body a{color:var(--blue)}
 @media (max-width:900px){#hq{top:auto;width:100%;height:74%;border-radius:12px 12px 0 0;overflow:hidden}#hq .top{padding:9px 16px 8px}.mts{gap:10px;padding:9px 16px;font-size:14px}.kpi b{font-size:23px}#body{padding:14px 16px 20px}.foot{padding:10px 14px}#hq .top h2{font-size:18px}}
-@media (max-width:520px){.act{grid-template-columns:minmax(0,1fr) 112px}.mts{grid-template-columns:1fr 1fr;gap:6px 18px}.mts .bar{height:6px;margin-top:3px}.vol .bar{width:80px}}
+@media (max-width:520px){.sum{gap:6px}.sum div{padding:8px;font-size:14px}.sum b{font-size:19px}.act{grid-template-columns:minmax(0,1fr) 112px}.mts{grid-template-columns:1fr 1fr;gap:6px 18px}.mts .bar{height:6px;margin-top:3px}.vol .bar{width:80px}}
 </style>
 <section id="hq" hidden aria-label="สำนักงานมูลนิธิ"></section>
 
